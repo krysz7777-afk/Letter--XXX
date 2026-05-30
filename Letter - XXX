@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Negita ❤️</title>
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#ff758c,#ff7eb3);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.card{
+    background:white;
+    max-width:800px;
+    padding:40px;
+    border-radius:25px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.15);
+    text-align:center;
+}
+
+.heart{
+    font-size:60px;
+    animation: pulse 1.5s infinite;
+}
+
+h1{
+    color:#ff4f81;
+    margin:15px 0;
+}
+
+p{
+    color:#444;
+    line-height:1.8;
+    margin:12px 0;
+}
+
+button{
+    margin-top:20px;
+    padding:14px 30px;
+    border:none;
+    border-radius:30px;
+    background:#ff4f81;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.hidden{
+    display:none;
+}
+
+.final-question{
+    margin-top:25px;
+}
+
+.option-btn{
+    margin:10px;
+}
+
+@keyframes pulse{
+    50%{
+        transform:scale(1.1);
+    }
+}
+</style>
+</head>
+<body>
+<div class="card">
+<div class="heart">❤️</div>
+<h1>For Negita</h1>
+<p>
+Hi Negita,
+</p>
+<p>
+It's Krish.
+</p>
+<p>
+I know it's been two years, and I don't know how you'll feel reading this,
+but there are things I've wanted to say for a long time.
+</p>
+<p>
+Back then, we spent so much time talking that eventually I felt like I was running out of things to say.
+Instead of appreciating what we had, I let myself become distant and bored.
+Looking back now, I realize the problem wasn't that there was nothing left to talk about—
+it was that I stopped valuing the little moments we shared.
+</p>
+<p>
+For that, I'm truly sorry.
+</p>
+<button onclick="showMore()">
+Read More
+</button>
+<div id="more" class="hidden">
+<p>
+Even after all this time, there are memories I haven't forgotten.
+I still remember the first day I met you.
+You were wearing a red bodycon dress,
+and I remember thinking how beautiful you looked.
+</p>
+<p>
+The past can't be changed, and I don't expect you to forget everything.
+I just wanted to be honest and tell you that I've spent a lot of time reflecting on us and on my mistakes.
+</p>
+<p>
+You meant a lot to me then, and you still hold a special place in my memories today.
+</p>
+<p>
+If you're willing, I'd love the chance to start over—
+not by pretending the past never happened,
+but by learning from it and building something better, slowly and sincerely.
+</p>
+<div class="final-question">
+<h2>Would you be willing to give us another chance? ❤️</h2>
+ Yes 💕 
+ Let’s Talk First ☺️ 
+</div>
+</div>
+</div>
+<script>
+function showMore(){
+    document.getElementById("more").style.display="block";
+}
+</script>
+</body>
+</
